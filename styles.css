@@ -119,6 +119,34 @@ button {
   height: 72px;
 }
 
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px var(--btn-bg);
+  transition: transform 0.25s ease;
+}
+
+.tg-btn:hover {
+  transform: translateY(-2px);
+}
+
+.tg-btn img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  display: block;
+}
+
 .logo {
   display: inline-flex;
   align-items: center;
