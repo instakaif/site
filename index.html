@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="InstaKaif — модифицированный клиент Instagram для Android с приватностью, загрузкой Reels, блокировкой рекламы и нативным интерфейсом.">
+  <title>InstaKaif</title>
+  <link rel="icon" type="image/png" href="./assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar reveal">
+    <div class="container navbar__inner">
+      <a href="#" class="logo">
+        <img src="./assets/logo.png" alt="InstaKaif" width="28" height="28">
+        <span>InstaKaif</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#features" class="nav__link">Возможности</a>
+        <a href="#how-it-works" class="nav__link">Как устроено</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+      </nav>
+      <a href="#download" class="btn btn--sm btn--primary">Скачать</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <h1 class="hero__title">Instagram без лишнего. Полный контроль.</h1>
+          <p class="hero__subtitle">Модифицированный клиент с приватностью, загрузкой Reels и фото в оригинале, блокировкой рекламы и нативным интерфейсом. Работает параллельно с оригиналом.</p>
+          <div class="hero__actions">
+            <a href="#download" class="btn btn--primary btn--lg">
+              <svg class="btn__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Скачать APK
+            </a>
+            <a href="#features" class="btn btn--secondary btn--lg">Смотреть функции</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" id="mockupWrap">
+          <div class="mockup" id="mockup">
+            <div class="mockup__header">
+              <span class="mockup__dot"></span>
+              <span class="mockup__title">Kaif Settings</span>
+            </div>
+            <div class="mockup__list">
+              <label class="mockup__row">
+                <span class="mockup__label">Нечиталка</span>
+                <input type="checkbox" class="toggle" checked>
+              </label>
+              <label class="mockup__row">
+                <span class="mockup__label">Неписалка</span>
+                <input type="checkbox" class="toggle" checked>
+              </label>
+              <label class="mockup__row">
+                <span class="mockup__label">Анонимный просмотр сторис</span>
+                <input type="checkbox" class="toggle" checked>
+              </label>
+              <label class="mockup__row">
+                <span class="mockup__label">Блокировка рекламы</span>
+                <input type="checkbox" class="toggle" checked>
+              </label>
+              <label class="mockup__row">
+                <span class="mockup__label">Скачивание медиа</span>
+                <input type="checkbox" class="toggle">
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Все функции в одном месте</h2>
+          <p class="section__subtitle">Каждый тумблер решает реальную задачу и остаётся незаметным в интерфейсе.</p>
+        </div>
+
+        <div class="bento">
+          <article class="bento__card bento__card--wide reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h3"/><path d="M20 7V4h-3"/><path d="M4 17v3h3"/><path d="M20 17v3h-3"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3 class="bento__title">Приватность в Direct</h3>
+            <p class="bento__text">Нечиталка и Неписалка отключают отчёты о прочтении и индикатор набора текста.</p>
+          </article>
+
+          <article class="bento__card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m5 5 2.8 2.8"/><path d="m17 5-2.8 2.8"/><path d="M12 12v8"/><path d="M5 19h14"/></svg>
+            </div>
+            <h3 class="bento__title">Оффлайн режим</h3>
+            <p class="bento__text">Не обновляй статус «В сети» и время последнего посещения.</p>
+          </article>
+
+          <article class="bento__card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3 class="bento__title">Анонимный просмотр</h3>
+            <p class="bento__text">Смотри Stories и Live без попадания в списки просмотров.</p>
+          </article>
+
+          <article class="bento__card bento__card--wide reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </div>
+            <h3 class="bento__title">Скачивание Reels, фото и каруселей</h3>
+            <p class="bento__text">Нативная кнопка загрузки под постами и в меню Reels.</p>
+          </article>
+
+          <article class="bento__card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 4.8-5.1.4 3.9 3.4-1.2 5 4.3-2.6 4.3 2.6-1.2-5 3.9-3.4-5.1-.4Z"/></svg>
+            </div>
+            <h3 class="bento__title">Максимальное качество</h3>
+            <p class="bento__text">Принудительный запрос наилучшего битрейта и разрешения.</p>
+          </article>
+
+          <article class="bento__card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10H12V2Z"/></svg>
+            </div>
+            <h3 class="bento__title">Блокировка рекламы</h3>
+            <p class="bento__text">Отключает рекламные вставки в ленте, сторис и рилс.</p>
+          </article>
+
+          <article class="bento__card reveal">
+            <div class="bento__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="M14 9l3 3-3 3"/></svg>
+            </div>
+            <h3 class="bento__title">Чистый Reels</h3>
+            <p class="bento__text">Убери кнопки «Сохранить» и «Репост» с панели видео.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section section--muted" id="how-it-works">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Как открыть настройки</h2>
+          <p class="section__subtitle">Три простых шага до полного контроля.</p>
+        </div>
+
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title">Скачай и установи</h3>
+            <p class="step__text">Скачай и установи InstaKaif.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">02</span>
+            <h3 class="step__title">Войди и нажми 5 раз</h3>
+            <p class="step__text">Авторизуйся как обычно, затем нажми 5 раз подряд на вкладку «Главная» в нижней панели.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step__num">03</span>
+            <h3 class="step__title">Настрой под себя</h3>
+            <p class="step__text">Откроется меню настроек. Включай нужные тумблеры — изменения применяются сразу.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="download reveal">
+          <div class="download__content">
+            <h2 class="download__title">Готов попробовать InstaKaif?</h2>
+            <p class="download__subtitle">Версия на базе Instagram 460.0.0.0.42 · Минимальная версия Android 9.0 (API 28)</p>
+          </div>
+          <div class="download__actions">
+            <!-- ВАЖНО: замените USERNAME/instakaif на свой репозиторий GitHub -->
+            <a href="https://github.com/USERNAME/instakaif/releases/latest/download/InstaKaif_Clone.apk" class="btn btn--primary btn--xl download__btn" data-file="InstaKaif_Clone.apk">
+              <span class="download__label">Скачать InstaKaif&nbsp;<span class="apk-badge">.apk</span></span>
+            </a>
+            <p class="download__note">Ставится параллельно с оригинальным Instagram</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--muted" id="faq">
+      <div class="container">
+        <div class="section__header reveal">
+          <h2 class="section__title">Частые вопросы</h2>
+        </div>
+
+        <div class="faq">
+          <details class="faq__item reveal">
+            <summary class="faq__question">
+              <span>Можно ли установить InstaKaif рядом с официальным Instagram?</span>
+              <span class="faq__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__answer">
+              <p>Да, InstaKaif не конфликтует с оригинальным приложением и работает независимо.</p>
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary class="faq__question">
+              <span>Как открыть меню настроек мода?</span>
+              <span class="faq__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__answer">
+              <p>Нажмите 5 раз подряд на иконку домика (Home) в нижней панели навигации. Откроется меню Kaif Settings.</p>
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary class="faq__question">
+              <span>Куда сохраняются скачанные видео и фото?</span>
+              <span class="faq__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__answer">
+              <p>Все файлы сохраняются в папку Download/InstaKaif во внутренней памяти телефона.</p>
+            </div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary class="faq__question">
+              <span>Какая версия Instagram в основе?</span>
+              <span class="faq__plus" aria-hidden="true"></span>
+            </summary>
+            <div class="faq__answer">
+              <p>Текущая сборка основана на Instagram 460.0.0.0.42. Минимальная версия Android — 9.0 (API 28).</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="logo logo--muted">
+        <img src="./assets/logo.png" alt="" width="28" height="28">
+        <span>InstaKaif</span>
+      </a>
+      <p class="footer__copy">© 2026</p>
+      <p class="footer__disclaimer">Неофициальная модификация клиента. Все права на бренд принадлежат их владельцам.</p>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
